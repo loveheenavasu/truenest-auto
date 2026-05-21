@@ -9,7 +9,7 @@ out/
 .env
 .env.*
 .env.local
-.env.*.local
+.env.*.localg
 .env.example
 .env.development
 .env.production
